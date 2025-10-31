@@ -1,0 +1,145 @@
+//versao nivel iniciante do desafio
+#include <stdio.h>
+int main(){
+//movimentação da torre
+for (int i = 1; i <=5; i++)
+{
+    printf("A torre andou uma casa a direita\n");
+}
+
+    //movimentação do bispo
+int i = 1;
+while (i <= 5)
+{
+    printf("O bispo andou uma casa a direita e pra cima\n");
+    i++;
+}
+
+    //movimentação da rainha
+int r = 1;
+do{
+    printf("A rainha andou uma casa a esquerda.\n");
+    r++;
+} while(r <= 8);
+retunr 0;
+}
+
+
+
+
+//versao nivel intermediario do desafio
+#include <stdio.h>
+int main(){
+//movimentação da torre
+for (int i = 1; i <=5; i++)
+{
+    printf("A torre andou uma casa a direita\n");
+}
+
+    //movimentação do bispo
+int i = 1;
+while (i <= 5)
+{
+    printf("O bispo andou uma casa a direita e pra cima\n");
+    i++;
+}
+
+    //movimentação da rainha
+int r = 1;
+do{
+    printf("A rainha andou uma casa a esquerda.\n");
+    r++;
+} while(r <= 8);
+
+ //movimentação do cavalo
+int c;
+int baixo = 2;
+int esquerda = 1;
+printf("\n");
+printf("cavalo\n");
+printf("\n");
+
+    for(c = 1; c <= baixo ; c++)
+    {
+        printf("baixo \n");
+        int j = 1;
+            while (j <= esquerda && c == baixo)
+            {
+                printf("esquerda\n");
+                j++;
+            }
+    }
+retunr 0;
+}
+
+
+
+
+
+// versao nivel mestre do desafio
+#include <stdio.h>
+
+void rainha (int r){
+    if (r == 0){
+        return;
+    }
+    printf("esquerda\n");
+    rainha (r - 1);
+}
+
+void torre (int t){
+    if (t == 0){
+        return;
+    }
+    printf("direita\n");
+    torre (t - 1);
+}
+
+void bispo (int b){
+    if (b == 0){
+        return;
+    }
+    for(int i=1; i<=1; i++){
+        for(int j=1; j<=i; j++){
+                printf("cima\n");
+                printf("direita\n");
+        }
+    }
+    bispo (b - 1);
+}
+
+
+int main(){
+
+    printf("movimentação da rainha\n");
+    rainha(8);
+
+    printf("\n");
+
+    printf("movimentação da torre\n");
+    torre(5);
+
+    printf("\n");
+    
+    printf("movimentação do bispo\n");
+    bispo(5);
+
+    printf("\n");
+    
+    printf("movimentação do cavalo\n");
+    int cima = 0,   direita = 0;
+    for(int i = 1, j= 0; i<=3;i++, j++)
+    {
+        if(i <= 2){
+            printf("Cima\n");
+            cima ++;
+            continue;
+        }
+        if(i == 3){
+            printf("direita\n");
+            direita++;
+            break;
+            }
+    }
+    return 0;
+}
